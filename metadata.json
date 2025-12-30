@@ -1,0 +1,7 @@
+{
+  "name": "Uniflex Móveis - E-commerce Corporativo",
+  "description": "Loja completa de móveis para escritório com integração de catálogo, carrinho e checkout profissional.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,13 @@
+
+/* Resets básicos que não conflitam com o Tailwind */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* O Tailwind é carregado via script no index.html para este ambiente */
